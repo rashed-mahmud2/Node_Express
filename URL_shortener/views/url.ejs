@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Url</title>
+</head>
+<body>
+    <h1>URL Shortener</h1>
+    <% if (locals?.id) { %>
+        <p>
+            URL Generated:
+            <a href="http://localhost:8002/url/<%= id %>">http://localhost:8002/url/<%= id %></a>
+        </p>
+        <% } %>
+            <div>
+                <form action="/url" method="post">
+                    <label>Enter Your original URL</label>
+                    <input type="text" name="url" placeholder="https://www.example.com/" />
+                    <button type="submit">Generate</button>
+                </form>
+            </div>
+</body>
+</html>
